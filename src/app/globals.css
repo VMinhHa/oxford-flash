@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@custom-variant dark (@media (prefers-color-scheme: dark));
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@keyframes countdown {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+@layer components {
+  .nav-btn {
+    @apply grid h-12 w-12 place-items-center rounded-full bg-white text-xl shadow ring-1 ring-slate-200 hover:ring-indigo-400 disabled:opacity-30 dark:bg-slate-800 dark:ring-slate-700;
+  }
+}
