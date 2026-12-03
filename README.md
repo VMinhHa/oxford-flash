@@ -20,6 +20,13 @@ npm run dev      # http://localhost:3000
 npm run build && npm start
 ```
 
+## Deploy (GitHub Pages)
+
+`.github/workflows/deploy-pages.yml` builds a static export (`out/`) and deploys it on every push to `main`.
+One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+Try the export locally: `STATIC_EXPORT=1 PAGES_BASE_PATH=/oxford-flash npm run build`, then serve `out/` under `/oxford-flash/`.
+
 ## Data
 
 | File | Description |

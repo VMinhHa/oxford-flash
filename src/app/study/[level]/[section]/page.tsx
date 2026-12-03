@@ -4,6 +4,9 @@ import { StudyClient } from "@/components/StudyClient";
 import { LevelBadge } from "@/components/Speaker";
 import { allSections, sections, sectionWords } from "@/lib/words";
 
+// Every section is pre-rendered; unknown ones 404 (required for the static GitHub Pages export).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return allSections().map((s) => ({ level: s.level, section: String(s.index) }));
 }
